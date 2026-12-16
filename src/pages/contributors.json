@@ -1,7 +1,7 @@
 {
-  "total": 31,
+  "total": 32,
   "offset": 0,
-  "limit": 31,
+  "limit": 32,
   "data": [
     {
       "page": "/",
@@ -25,7 +25,7 @@
         "https://avatars.githubusercontent.com/u/3064757?v=4",
         "https://avatars.githubusercontent.com/u/57922?v=4"
       ],
-      "lastUpdated": "9/25/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/api/experimental/assets/author/",
@@ -67,6 +67,13 @@
         "https://avatars.githubusercontent.com/u/70567208?v=4"
       ],
       "lastUpdated": "7/22/2025"
+    },
+    {
+      "page": "/api/experimental/folders/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/2913944?v=4"
+      ],
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/api/experimental/forms/",
